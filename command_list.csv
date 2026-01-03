@@ -1,0 +1,28 @@
+    1  git config --global user.name "Oksana Hrokholska"
+    2  git config --global user.email oxilja12@gmail.com
+    3  git clone https://github.com/HrOksana28/HW_10.git
+    4  cd HW_10
+    5  touch text_ignore.txt
+    6  nano .gitignre
+    7  nano .gitignore
+    8  git status
+    9  git add
+   10  git add .
+   11  git commit -m "Added text_ignore.txt"
+   12  touch main_test.txt
+   13  git add .
+   14  git add.
+   15  git commit -m "Add main_test.txt"
+   16  git branch
+   17  git checkout -b develop
+   18  touch develop_test.txt
+   19  git add .
+   20  git commit -m "Add develop_test.txt"
+   21  nano develop_test.txt
+   22  git status
+   23  git add .
+   24  git commit -m "Add just a small change"
+   25  git checkout main
+   26  git merge develop
+   27  git log
+   28  history > command_list.csv
